@@ -4,6 +4,6 @@ Data Transmission: Ethernet
 Temperature Sensor: Enabled 
 AQI Sensor: Disabled  
 Display Mode: Local 
-Humidity Sensor: Enabled 
+Humidity Sensor: Disabled 
 Data Storage: Local 
 Alert System: Disabled 
