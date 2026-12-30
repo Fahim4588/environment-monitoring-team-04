@@ -1,0 +1,1 @@
+Member 4: Power optimisation and sampling interval update

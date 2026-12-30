@@ -1,5 +1,5 @@
 Project: Environmental Monitoring Sampling 
-Interval: 5 seconds  
+Interval: 30 seconds  
 Data Transmission: Ethernet
 Temperature Sensor: Enabled 
 AQI Sensor: Enabled  
